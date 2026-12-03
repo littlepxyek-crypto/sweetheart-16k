@@ -1,5 +1,5 @@
 import json,os,unicodedata as u
-M=dict(zip("happy sad tired anxious angry excited lonely bored".split(),"yay sorry rest breathe vent woohoo beside game".split()))
+M=dict(zip("happy sad tired anxious angry excited lonely bored".split(),"yay hug nap calm vent hype alone game".split()))
 def W(s):return"".join(c if u.category(c)[0]in"LN"else" "for c in s).split()
 def N(s):return[w for w in W(s)if w!="I"and u.category(w[0])=="Lu"]
 def A(c):
